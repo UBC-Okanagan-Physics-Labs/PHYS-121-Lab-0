@@ -89,7 +89,7 @@ def install_and_import(package):
 ###############################################################################
 # Check to see if required packages are already installed.                    #
 # If not, then install them.                                                  #
-# - modified 20240624                                                         #
+# - modified 20261228                                                         #
 ############################################################################### 
 # Start the 'Check' function.
 def Installer():
@@ -97,7 +97,8 @@ def Installer():
     import sys
     import subprocess
     cnt = 0
-    package_names = ['uncertainties', 'pdfkit', 'PyPDF2']
+    #package_names = ['uncertainties', 'pdfkit', 'PyPDF2']
+    package_names = ['uncertainties']
     for name in package_names:
         spec = importlib.util.find_spec(name)
         if spec is None:
